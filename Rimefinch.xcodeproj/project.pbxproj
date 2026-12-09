@@ -1,0 +1,44 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+7C0347788F689E5F3C662292 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App.swift"; sourceTree = "<group>"; };
+DE795FDB77A41C6BE6651ED1 = { isa = PBXBuildFile; fileRef = 7C0347788F689E5F3C662292; };
+9C6282ADD41FBC639424A71F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ControlsPanel.swift"; sourceTree = "<group>"; };
+B3EA5429358BEDF242F3D3E2 = { isa = PBXBuildFile; fileRef = 9C6282ADD41FBC639424A71F; };
+248DF1554E9A3019EE8474B5 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopIcons.swift"; sourceTree = "<group>"; };
+035260ACDAD8C64A5E7FDFD5 = { isa = PBXBuildFile; fileRef = 248DF1554E9A3019EE8474B5; };
+90187CCC3140D262B9178276 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DockLocator.swift"; sourceTree = "<group>"; };
+B105595ACACD9FCFB9ACE68A = { isa = PBXBuildFile; fileRef = 90187CCC3140D262B9178276; };
+4C239DCB9550EE0A7CF70CE0 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FieldControls.swift"; sourceTree = "<group>"; };
+2FC702FB299BED2E2F7F2A60 = { isa = PBXBuildFile; fileRef = 4C239DCB9550EE0A7CF70CE0; };
+D83024F6517ED3FF9E1B79D8 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IceFringe.swift"; sourceTree = "<group>"; };
+203BF5443C42C03B5BC37B08 = { isa = PBXBuildFile; fileRef = D83024F6517ED3FF9E1B79D8; };
+9352EBA0F0DBB5D93A2E58F4 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SnowPointer.swift"; sourceTree = "<group>"; };
+91F474CE20FF0E8DCCD698D3 = { isa = PBXBuildFile; fileRef = 9352EBA0F0DBB5D93A2E58F4; };
+7D73EB5CC93F17228AE67750 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SnowScene.swift"; sourceTree = "<group>"; };
+CA0CB393736B03F99FFC856C = { isa = PBXBuildFile; fileRef = 7D73EB5CC93F17228AE67750; };
+042C643E55A951225F20C1EF = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Snowpack.swift"; sourceTree = "<group>"; };
+20CB7751BAEE6835F6EF5CA0 = { isa = PBXBuildFile; fileRef = 042C643E55A951225F20C1EF; };
+83442FE538AD0AC15C5D1AD7 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Surfaces.swift"; sourceTree = "<group>"; };
+5E60E1AC4BB97FEFD306609D = { isa = PBXBuildFile; fileRef = 83442FE538AD0AC15C5D1AD7; };
+D6C2B8B67D17169CA82D9FEA = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WinterActors.swift"; sourceTree = "<group>"; };
+0F2437617CE8D43A4309539A = { isa = PBXBuildFile; fileRef = D6C2B8B67D17169CA82D9FEA; };
+97AE535A8257C7F3D03A960B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WinterOptions.swift"; sourceTree = "<group>"; };
+F9FCD07046C0FEAB8907F064 = { isa = PBXBuildFile; fileRef = 97AE535A8257C7F3D03A960B; };
+E3540777FE50E63C5A3966DF = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+098CF758E8B222B0FE5D3B4A = { isa = PBXBuildFile; fileRef = E3540777FE50E63C5A3966DF; };
+4D4B883099E377BD45B6F644 = { isa = PBXGroup; path = Rimefinch; sourceTree = "<group>"; children = (7C0347788F689E5F3C662292,9C6282ADD41FBC639424A71F,248DF1554E9A3019EE8474B5,90187CCC3140D262B9178276,4C239DCB9550EE0A7CF70CE0,D83024F6517ED3FF9E1B79D8,9352EBA0F0DBB5D93A2E58F4,7D73EB5CC93F17228AE67750,042C643E55A951225F20C1EF,83442FE538AD0AC15C5D1AD7,D6C2B8B67D17169CA82D9FEA,97AE535A8257C7F3D03A960B,E3540777FE50E63C5A3966DF,); };
+8EC0ECD12CF9DAB5400A7D2C = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rimefinch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+4DEC8F2817DBD4086BFF1F28 = { isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (8EC0ECD12CF9DAB5400A7D2C,); };
+B337799BE6F7BE22060674B0 = { isa = PBXGroup; sourceTree = "<group>"; children = (4D4B883099E377BD45B6F644,4DEC8F2817DBD4086BFF1F28,); };
+D5089F57FA20B48506E820CB = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (DE795FDB77A41C6BE6651ED1,B3EA5429358BEDF242F3D3E2,035260ACDAD8C64A5E7FDFD5,B105595ACACD9FCFB9ACE68A,2FC702FB299BED2E2F7F2A60,203BF5443C42C03B5BC37B08,91F474CE20FF0E8DCCD698D3,CA0CB393736B03F99FFC856C,20CB7751BAEE6835F6EF5CA0,5E60E1AC4BB97FEFD306609D,0F2437617CE8D43A4309539A,F9FCD07046C0FEAB8907F064,); };
+565AF3D71DF22F327693BD7F = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (098CF758E8B222B0FE5D3B4A,); };
+094BE598E917CC92BA29F3A7 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0; files = (); };
+F94F0C460255EEAB65F8011D = { isa = XCBuildConfiguration; buildSettings = { ARCHS = arm64; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
+0344578DBA8A5C7C857DD745 = { isa = XCBuildConfiguration; buildSettings = { ARCHS = arm64; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+10A94E90D360957676817776 = { isa = XCConfigurationList; defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; buildConfigurations = (F94F0C460255EEAB65F8011D,0344578DBA8A5C7C857DD745,); };
+1B587182608C40047CA3E6EF = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Rimefinch; PRODUCT_BUNDLE_IDENTIFIER = studio.rimefinch.desktop; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment"; MARKETING_VERSION = 1.2; CURRENT_PROJECT_VERSION = 6; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ENABLE_HARDENED_RUNTIME = YES; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-";  }; name = Debug; };
+92E0EF04239BA9CCDE52AB09 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Rimefinch; PRODUCT_BUNDLE_IDENTIFIER = studio.rimefinch.desktop; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment"; MARKETING_VERSION = 1.2; CURRENT_PROJECT_VERSION = 6; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ENABLE_HARDENED_RUNTIME = YES; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-";  }; name = Release; };
+4AF72AA219E3EB6C8F33C14B = { isa = XCConfigurationList; defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; buildConfigurations = (1B587182608C40047CA3E6EF,92E0EF04239BA9CCDE52AB09,); };
+3E086C11A3386065071A3B6C = { isa = PBXNativeTarget; name = Rimefinch; productName = Rimefinch; productType = "com.apple.product-type.application"; buildConfigurationList = 4AF72AA219E3EB6C8F33C14B; buildPhases = (D5089F57FA20B48506E820CB,094BE598E917CC92BA29F3A7,565AF3D71DF22F327693BD7F,); buildRules = (); dependencies = (); productReference = 8EC0ECD12CF9DAB5400A7D2C; };
+8E65F5BD75EE6850CC04E29B = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = YES; LastSwiftUpdateCheck = 2630; LastUpgradeCheck = 2630; }; buildConfigurationList = 10A94E90D360957676817776; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = B337799BE6F7BE22060674B0; productRefGroup = 4DEC8F2817DBD4086BFF1F28; projectDirPath = ""; projectRoot = ""; targets = (3E086C11A3386065071A3B6C,); };
+}; rootObject = 8E65F5BD75EE6850CC04E29B; }
